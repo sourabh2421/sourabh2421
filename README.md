@@ -1,27 +1,30 @@
-# 💫 About Me:
-I’m a passionate full-stack developer with hands-on experience building real-world web applications using React, Node.js, Express, MongoDB, and Tailwind CSS. I’ve developed complete platforms like Nurture Dreams and Parma Academy, featuring authentication, dashboards, forums, and dynamic data flow between teachers and students. I enjoy integrating third-party APIs, designing clean user interfaces, and building scalable backends with secure data handling. My projects also include API-driven apps, portfolio websites, and feature-rich dashboards. I focus on writing clean, maintainable code and turning ideas into functional, user-friendly digital products
+# Hi, I'm Sourabh Singh 👋
 
+**Full Stack Developer** building web products with **React, Next.js, Node.js and MongoDB** — and helping local businesses (salons, cafés, coaching centres, schools) get found on Google with websites that bring calls and customers.
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/Sourabh Singh) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/Sourabh_singhhhh) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Sourabh Singh) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:dec99343@gmail.com) 
+- 🔭 Currently: Web Developer at **Parma Academy**, building and maintaining the school's website and internal staff tools
+- 🌱 Posting **DSA daily** and building in public
+- 💼 Open to **Full Stack / Frontend Developer** opportunities in Delhi and remote, plus freelance website projects for local businesses
+- 📍 Delhi, India
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Chakra](https://img.shields.io/badge/chakra-%234ED1C5.svg?style=for-the-badge&logo=chakraui&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Webpack](https://img.shields.io/badge/webpack-%238DD6F9.svg?style=for-the-badge&logo=webpack&logoColor=black) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=sourabh2421&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=sourabh2421&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=sourabh2421&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## 🚀 Featured Projects
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=sourabh2421&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+| Project | What it is | Stack |
+|---|---|---|
+| [Parma Academy](https://github.com/sourabh2421/parma-academy) | Website for an ICSE school in Ayodhya, with CMS-driven content and SEO prerendering | React, Vite, Tailwind CSS, Sanity CMS |
+| [QuillRest](https://github.com/sourabh2421/QuillRest) | E-commerce storefront for premium sleep products, with cart and WhatsApp enquiry | Next.js, TypeScript, Tailwind CSS, GSAP, Zustand |
+| [Roadster](https://github.com/sourabh2421/Roadster) | Lead-generation website for a 24/7 self-drive car rental in Greater Noida | React, Vite, Tailwind CSS, Framer Motion, Express, MongoDB |
+| [Jaideep Gandhi Photography](https://github.com/sourabh2421/jaideepgandhiphotography) | Image-led portfolio website for a photographer | Next.js, TypeScript, Tailwind CSS, Framer Motion, GSAP |
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+## 🛠️ Tech Stack
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=sourabh2421&limit=5&theme=dark&combine_all_yearly_contributions=true)
+**Frontend:** React · Next.js · TypeScript · JavaScript · Tailwind CSS · GSAP · Framer Motion
+**Backend:** Node.js · Express.js · REST APIs · JWT auth
+**Database:** MongoDB · PostgreSQL · Supabase · Firebase
+**Tools:** Git & GitHub · Vercel · Render · Vite · Postman
 
----
-[![](https://visitcount.itsvg.in/api?id=sourabh2421&icon=0&color=0)](https://visitcount.itsvg.in)
+## 🌐 Connect
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sourabh-singh-764137286/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/sourabhsingh.dev)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dec99343@gmail.com)
